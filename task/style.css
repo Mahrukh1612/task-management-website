@@ -1,0 +1,756 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+.container {
+    display: flex;
+    height: 100dvh;
+    width: 100%;
+}
+
+nav {
+    width: 100%;
+    height: 94px;
+        /* background-color: rgb(60 0 0/90%); */
+    /* background-color: rgb(10 10 60 / 90%); */
+  background-color: rgb(83 83 85);
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    position: absolute;
+}
+
+nav ul li{
+    list-style: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+nav ul li:hover{
+text-decoration: underline;
+color: white;
+
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 53px;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.main {
+    height: 59%;
+    width: 100%;
+        top: 94px;
+    background-color: rgb(60 60 62);
+    position: absolute;
+}
+
+.main h1 {
+    color: white;
+    position: absolute;
+    top: 154px;
+    font-size: 48px;
+    left: 360px;
+}
+
+  
+.main h2 {
+    color: rgb(239, 239, 58);
+    position: absolute;
+    top: 210px;
+    font-size: 30px;
+    left: 360px;
+}
+
+.main button {
+    position: absolute;
+    top: 275px;
+
+    padding: 7px 8px;
+    font-size: 30px;
+    left: 360px;
+    background-color: rgb(239, 239, 58);
+ color: rgb(0, 0, 0);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.main button:hover {
+
+    background-color: rgb(255, 255, 255);
+color: rgb(60 60 62);
+    border: 3px solid  rgb(60 60 62);
+}
+
+.features {
+    margin: auto;
+    height: 100%;
+    width: 100%;
+}
+
+.features h2 {
+    bottom: 227px;
+    justify-content: center;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    position: relative;
+    font-size: 43px;
+    top: 12px;
+ color: rgb(60 60 62);
+}
+
+.features div {
+    position: relative;
+    gap: 0px;
+        padding: 12px;
+    display: flex;
+    margin: auto 12px;
+    top: 25px;
+    justify-content: center;
+}
+ .first:hover, .second:hover, .third:hover{
+    background-color: #34167a;
+ }
+.first{
+    height: 157px;
+    width: 329px;
+    border-radius: 7px;
+    background-color: rgb(60 60 62);
+    color: white;
+}
+.second{
+    height: 157px;
+    width: 329px;
+    border-radius: 7px;
+    background-color: rgb(60 60 62);
+    color: white;
+}
+.third{
+    height: 157px;
+    width: 329px;
+    border-radius: 7px;
+      background-color: rgb(60 60 62);
+    color: white;
+}
+
+
+.features img {
+    height: 83px;
+    width: 83px;
+        top: 12px;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.features h4 {
+    font-size: 20px;
+    position: absolute;
+    top: 99px;
+    white-space: nowrap;
+        color: rgb(239, 239, 58);
+    display: flex;
+    justify-content: center;
+}
+
+.features p {
+    color: rgb(255, 255, 255);
+    font-size: 19px;
+    position: relative;
+    width: 205px;
+    top: 45px;
+    margin-top: 27px;
+    display: flex;
+    justify-content: center;
+    
+    align-items: center;
+} 
+
+.reviews {
+    height: 100%;
+    width: 100%;
+}
+
+.reviews h1 {
+    font-size: 43px;
+    left: 39px;
+    /* position: absolute; */
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 74px;
+    display: flex;
+    top: 1471px;
+color: rgb(60 60 62);
+}
+
+.reviews h4 {
+    font-size: 22px;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+color: rgb(60 60 62);
+}
+
+.reviews h6 {
+    font-size: 20px;
+    font-weight: bolder;
+    position: absolute;
+left: 481px;
+    color: rgb(239, 239, 58);
+    top: 69px;
+    white-space: nowrap;
+}
+
+.reviews p {
+    color: white;
+    font-size: 23px;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    display: flex;
+    width: 59%;
+    padding: 42px;
+        margin-top: -24px;
+}
+
+.para {
+    display: flex;
+    flex-direction: column;
+    margin: 23px auto;
+    height: 95px;
+    top: 19px;
+    /* padding: 12px; */
+    position: relative;
+    width: 899px;
+    justify-content: center;
+    background-color: rgb(60 60 62);
+
+}
+
+.reviews .para:hover {
+    height: 110px;
+    width: 910px;
+}
+.pricing {
+    height: 78%;
+    width: 62%;
+}
+
+.pricing {
+    height: 56%;
+    width: 100%;
+}
+.pricing div {
+    position: relative;
+    display: flex;
+    top: 49px;
+    margin: auto 9px;
+    justify-content: center;
+}
+.free {
+    width: 325px;
+    height: 332px;
+    border-radius: 7px;
+    background-color: rgb(60 60 62);
+    color: white;
+}
+.pro {
+    width: 325px;
+    height: 332px;
+    border-radius: 7px;
+    background-color: rgb(60 60 62);
+    color: white;
+}
+.team{
+    width: 325px;
+    height: 332px;
+    border-radius: 7px;
+    background-color: rgb(60 60 62);
+    color: white;
+}
+.pricing div h2{
+        top: 17px;
+        font-size: 40px;
+    position: absolute;
+    /* color: rgb(239, 239, 58); */
+    /* text-decoration: underline; */
+}
+.pricing div p{
+    font-size: 18px;
+    position: absolute;
+    top: 73px;
+    font-weight: bold;
+}
+.pricing div .free, .pricing div .pro, .pricing div .team {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 37px;
+    font-weight: bold;
+}
+.pricing h1 {
+    font-size: 43px;
+    top: 35px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+color: rgb(60 60 62);
+}
+
+.pricing h4 {
+display: flex;
+    top: 32px;
+    justify-content: center;
+    font-size: 22px;
+    position: relative;
+}
+.pricing button {
+    position: absolute;
+    height: 49px;
+    width: 211px;
+    top: 245px;
+    background-color: rgb(239, 239, 58);
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.pricing button:hover {
+    background-color: rgb(255, 255, 255);
+color: rgb(60 60 62);
+
+}
+
+/* Popup Form CSS */
+.form-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 1000;
+}
+.form-container {
+    background-color: white;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.form-container input[type=text],
+.form-container input[type=file] {
+    width: 81%;
+    padding: 9px;
+    margin-bottom: 0px;
+}
+.form-container .btn {
+    background-color: rgb(239, 239, 58);
+    color: black;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    font-size: 16px;
+        position: relative;
+    top: -2px;
+    width: 187px;
+    border-radius: 4px;
+}
+.form-container .btn:hover {
+       background-color: rgb(255, 255, 0);
+border: 2px solid rgb(239, 239, 58);
+    color: black;
+}
+.form-container .cancel {
+    background-color: red;
+    color: white;
+}
+.form-container .cancel:hover {
+   background-color: crimson;
+   border: 2px solid red;
+    color: black;
+}
+
+.CTA{
+    height: 35%;
+    width: 100%;
+    bottom: -2025px;
+    background-color: rgb(196 196 208);
+    position: absolute;
+}
+.CTA p{
+color: rgb(60 60 62);
+font-size: 20px;
+    position: relative;
+    display: flex;
+    margin: auto;
+    top: 32px;
+    justify-content: center;
+}
+.CTA h4{
+color: rgb(60 60 62);
+    top: 26px;
+    position: relative;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    font-size: 37px;
+}
+.CTA h6{
+ color: rgb(60 60 62);
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+        position: relative;
+    top: 54px;
+}
+.btn{
+    display: flex;
+    margin: auto;
+    justify-content: center;  
+      position: relative;
+    top: 58px;
+
+}
+.CTA .btn button{
+    height: 49px;
+    width: 211px;
+    background-color: rgb(239, 239, 58);
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+}
+.CTA button:hover {
+    background-color: rgb(255, 255, 255);
+color: rgb(60 60 62);
+
+}
+footer {
+    height: 26%;
+    width: 100%;
+    position: absolute;
+    background-color: rgb(60 60 62/90%);
+    color: white;
+    bottom: -2456px;
+}
+
+footer .p1 {
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    font-size: 17px;
+    margin-top: 16px;
+}
+
+footer .p2 {
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    font-size: 18px;
+    margin-top: 38px;
+    font-weight: bold;
+}
+
+footer .images {
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 31px;
+    gap: 18px;
+}
+
+footer img {
+    border-radius: 50%;
+
+}
+
+footer img:hover {
+    box-shadow: 0px 0px 5px 5px rgb(239, 239, 58);
+    width: 38px;
+    height: 38px;
+}
+@media screen and (max-width:1077px) and (min-width:750px) {
+    .main {
+        width: 160vh;
+    }
+    .main h1{
+                top: 104px;
+    }
+nav{
+        width: 160vh;
+    }
+.features div {
+    gap: 46px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    top: 25px;
+    margin: auto;
+    justify-content: center;
+}
+    .first {
+    height: 174px;
+    width: 571px;
+}
+    .second {
+    height: 174px;
+    width: 571px;
+}
+    .third{
+    height: 174px;
+    width: 571px;
+}
+.features h4 {
+        top: 77px;
+    left: 189px;
+}
+.features p {
+top: 15px;
+    left: 189px;
+}
+.features img {
+        top: 42px;
+        left: 44px;
+        height: 120px;
+        width: 120px;
+}
+
+.para {
+    width: 728px;
+}
+.reviews .para:hover {
+    width: 768px;
+}
+
+.pricing div {
+    flex-direction: column;
+            margin: auto;
+            gap: 14px;
+}
+
+.free {
+    width: 484px;
+    height: 203px;
+}
+.pro {
+    width: 484px;
+    height: 203px;
+}
+.team {
+    width: 484px;
+    height: 203px;
+}
+.pricing div h2 {
+    top: 6px;
+    font-size: 35px;
+}
+.pricing div p {
+    top: 48px;
+}
+.pricing div .free, .pricing div .pro, .pricing div .team {
+    font-size: 29px;
+}
+.pricing button {
+    width: 181px;
+    top: 138px;
+}
+    .CTA {
+        width: 160vh;
+        BOTTOM: -3410px;
+    }
+footer {
+        bottom: -3646px;
+        width: 160vh;
+}
+}
+@media screen and (max-width:750px) and (min-width:100px) {
+    nav{
+        width: 135vh;
+    }
+    .main {
+        width: 135vh;
+    }
+    .main h1 {
+        font-size: 40px;
+    left: 138px;
+            top: 104px;
+}
+.main h2 {
+    top: 154px;
+    font-size: 36px;
+    left: 138px;
+}
+.main button {
+    top: 222px;
+    font-size: 29px;
+    left: 138px;
+}
+    .features {
+        width: 135vh;
+    }
+    .features div {
+        gap: 46px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        top: 133px;
+        margin: auto;
+        justify-content: center;
+    }
+    .features h2 {
+        align-items: center;
+        top: 234px;
+    }
+
+    .first {
+    height: 174px;
+    width: 571px;
+}
+    .second {
+    height: 174px;
+    width: 571px;
+}
+    .third{
+    height: 174px;
+    width: 571px;
+}
+.features h4 {
+        top: 72px;
+    left: 189px;
+}
+.features p {
+        top: 11px;
+    left: 189px;
+}
+.features img {
+top: 38px;
+        left: 44px;
+        height: 120px;
+        width: 120px;
+}
+    .reviews {
+        width: 135vh;
+    }
+    .reviews h1 {
+        position: relative;
+        width: 381px;
+        top: 347px;
+    }
+.reviews h4 {
+    font-size: 29px;
+    display: flex
+;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+  color: rgb(83 83 85);
+}
+    .reviews h4 {
+        font-size: 29px;
+        display: flex
+;
+        margin: auto;
+        position: relative;
+        top: 344px;
+        justify-content: center;
+        align-items: center;
+color: rgb(83 83 85);
+    }
+.para {
+    display: flex;
+    flex-direction: column;
+    margin: 23px auto;
+    top: 19px;
+    position: relative;
+    justify-content: center;
+  background-color: rgb(83 83 85);
+    height: 129px;
+    top: 341px;
+    width: 464px;
+}
+.para:hover {
+    height: 140px;
+    width: 475px;
+}
+.reviews p {
+    width: 81%;
+}
+.reviews h6 {
+        left: 296px;
+    top: 97px;
+    white-space: nowrap;
+            font-size: 23px;
+}
+.pricing {
+        width: 135vh;
+}
+.pricing h1 {
+    top: 381px;
+}
+.pricing h4 {
+    top: 387px;
+}
+.pricing div .free, .pricing div .pro, .pricing div .team {
+    top: 365px;
+            font-size: 32px;
+}
+.pricing div {
+    flex-direction: column;
+            margin: auto;
+            gap: 14px;
+}
+
+.free {
+    width: 484px;
+    height: 203px;
+}
+.pro {
+    width: 484px;
+    height: 203px;
+}
+.team {
+    width: 484px;
+    height: 203px;
+}
+.pricing div h2 {
+    top: 6px;
+    font-size: 35px;
+}
+.pricing div p {
+    top: 48px;
+            font-size: 26px;
+}
+
+.pricing button {
+    width: 181px;
+    top: 138px;
+}
+.CTA {
+    width: 135vh;
+    BOTTOM: -3915px;
+}
+footer {
+       width: 135vh;
+        bottom: -4249px;
+}
+}
